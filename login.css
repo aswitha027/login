@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.signup-container {
+  width: 380px;
+  padding: 25px;
+  position: relative;
+}
+
+.logo {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 10px;
+  color: #000;
+}
+
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 15px;
+  border-bottom: 1px solid #ccc;
+}
+
+.tab {
+  text-decoration: none;
+  color: #555;
+  padding-bottom: 8px;
+  font-weight: 500;
+}
+
+.form {
+  margin-top: 20px;
+}
+
+.label {
+  display: block;
+  font-size: 14px;
+  color: #000;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.mobile-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+
+.mobile-input input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 14px;
+}
+
+.otp-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5px;
+}
+
+.otp-options {
+  display: flex;
+  gap: 10px;
+}
+
+.otp-options input {
+  margin-right: 5px;
+}
+
+.get-otp {
+  background: transparent;
+  border: none;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.otp-field input {
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 15px;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.3;
+}
+
+.complete-profile {
+  text-align: center;
+  font-size: 14px;
+  color: #000;
+  margin: 20px 0 10px;
+}
+
+.signup-btn {
+  width: 100%;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.email-signup {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+  margin: 18px 0 10px;
+}
+.btn{
+  width: 100%;
+  background:white;
+  color:black;
+  border: 1px solid black;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  border-color: black;
+
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 10px;
+}
+
+.icons img {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.terms {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+}
